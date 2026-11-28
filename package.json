@@ -1,0 +1,39 @@
+{
+  "name": "dsh-research-first",
+  "version": "1.0.0",
+  "description": "Research-First 调研先行：DeepSeek Harness 插件——每个新任务自动先调研再回答/执行，配五阶段可复用调研工作流技能（基于 93 篇研究论文）",
+  "license": "MIT",
+  "type": "module",
+  "author": "kasimobili",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "research",
+    "deep-research",
+    "research-first",
+    "调研"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kasimobili/dsh-research-first.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "skill",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
