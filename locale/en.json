@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Research-first protocol",
+    "description": "Injects a research-before-answer protocol into every session's system prompt: new tasks are researched on the web before answering or executing, continuations reuse the session's existing research, and depth adapts to task complexity.",
+    "detail": "docs/DETAIL.md"
+  }
+}
