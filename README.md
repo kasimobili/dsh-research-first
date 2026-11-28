@@ -56,33 +56,6 @@ git clone https://github.com/kasimobili/dsh-research-first.git
 - `enabled: false` — 停用协议（段落不再注入）；
 - `protocol: "…"` — 用自定义协议文本替换默认规则。
 
-## 验证记录
-
-两次全自动化行为验证（新会话、测试问题不含"调研"字样、行为报告回写），见 `docs/verification/`。
-
-## 目录结构
-
-```
-dsh-research-first/
-├── package.json          # dsh bundle 声明
-├── cordis.patch.yml      # 插件行：注入 Host 配置
-├── index.js              # 协议层：注册全局系统提示段落
-├── locale/               # 显示元数据（en / zh）
-├── icon.svg
-├── docs/
-│   ├── DETAIL.md         # 插件详情页
-│   ├── papers.md         # 93 篇论文清单
-│   └── verification/     # 两次自动化验证报告
-└── skill/
-    └── research-workflow/SKILL.md   # 方法层：五阶段 SOP
-```
-
-## 已知限制
-
-- 使用 `complete: true` 人设的预设（如 DSH 的 `minimal`）会按设计抑制其他提示段落，协议在其中不生效；
-- 协议是行为准则层：准确率仍受模型与信源质量影响，关键结论建议保留人工复核习惯；
-- 每次请求携带协议文本（约几百 token），这是"每轮必生效"的固有成本。
-
 ## License
 
 [MIT](LICENSE) © 2026 kasimobili
