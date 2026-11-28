@@ -1,0 +1,9 @@
+# Research-First: a global system-prompt section that makes every new task
+# research-before-answer. Inserted into the Host configuration, so it applies
+# to all sessions and presets (except presets whose persona declares
+# `complete: true`, which suppress every other section by design).
+- insert:
+    - id: research-first
+      name: 'dsh-research-first'
+      config:
+        enabled: true
