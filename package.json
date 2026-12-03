@@ -1,6 +1,6 @@
 {
   "name": "dsh-research-first",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "description": "Research-First 调研先行：DeepSeek Harness 插件——每个新任务自动先调研再回答/执行，配五阶段可复用调研工作流技能（基于 93 篇研究论文）",
   "license": "MIT",
   "type": "module",
